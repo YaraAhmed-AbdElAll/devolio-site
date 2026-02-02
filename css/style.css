@@ -1,0 +1,258 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* القائمة الأساسية */
+.nav-item.dropdown .dropdown-menu {
+  display: block; /* يظل موجودًا لكنه مخفي */
+  opacity: 0;
+  transform: translateY(10px); /* يبدأ منخفضًا قليلًا */
+  visibility: hidden;
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+/* عند تمرير الماوس على القائمة الأساسية */
+.nav-item.dropdown:hover > .dropdown-menu {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+}
+
+/* القائمة الفرعية (Deep Drop Down) */
+.dropdown.dropend .dropdown-menu {
+  display: block; /* يظل موجودًا لكنه مخفي */
+  opacity: 0;
+  transform: translateX(10px); /* يبدأ منحرفًا لليمين */
+  visibility: hidden;
+  position: absolute;
+  left: 100%;
+  top: 0;
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+/* عند تمرير الماوس على العنصر الأساسي، تظهر القائمة الفرعية */
+.dropdown.dropend:hover > .dropdown-menu {
+  opacity: 1;
+  transform: translateX(0);
+  visibility: visible;
+}
+.header .caption h1{
+  font-size: 60px;
+}
+.header {
+
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                    url(../images/photo_2025-02-10_19-25-42.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+header a{
+  text-decoration: none;
+}
+ 
+.navbar .nav-item{
+  position: relative;
+  
+}
+
+.navbar .nav-item::after{
+  content: '';
+  background-color: white;
+  width: 0%;
+  height: 3px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transition: all 1s;
+  
+
+}
+.navbar .nav-item:hover::after{
+  width: 90%;
+  
+}
+section{
+  padding-top: 100px;
+  margin-bottom: 50px;
+}
+#About h2{
+  position: relative;
+}
+#About h2::after{
+  content: '';
+  width: 20%;
+  height: 3px;
+  background-color: #0078FF;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.icon {
+  width: 75px;
+  height: 75px;
+  border: 6px solid #0078FF;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  transition: all 1s;
+ 
+}
+
+.card:hover .icon {
+  border: 6px solid #CDE1F8; 
+  background-color: #0078FF;
+  color: white;
+  
+}
+
+#achievments {
+  background-image: linear-gradient(rgba(13, 98, 194, 0.9), rgba(0, 0, 0, 0.4)), url(../images/pexels-firosnv-8171308.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #CDE1F8;
+}
+.icons {
+  width: 75px;
+  height: 75px;
+  border: 7px solid #CDE1F8;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+ 
+}
+ .p{
+  position: relative;
+  
+}
+ .p::after{
+  content: '';
+  width: 5%;
+  height: 4px;
+  background-color: #0078FF;
+  position: absolute;
+  top: 30px;
+  left:47%;
+  
+
+}
+#portfolio .card {
+  overflow: hidden;
+}
+.card-img-top {
+  transition: all 0.5s;
+  
+}
+
+#portfolio .card:hover .card-img-top {
+  transform: scale(1.2);
+  
+}
+#clients{
+  background-image: linear-gradient(rgba(13, 98, 194, 0.9), rgba(0, 0, 0, 0.4)), url(../images/pexels-firosnv-8171308.jpg );
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+  
+}
+
+.carousel-item {
+  height: 330px;  
+  overflow: hidden;
+}
+#blog .card .card-title{
+  transition: all 1s;
+}
+
+#blog .card .card-title:hover {
+  color: #0078FF;
+  cursor: pointer;
+
+}
+
+#contact {
+  background-image: linear-gradient(rgba(13, 98, 194, 0.9), rgba(0, 0, 0, 0.4)), url(../images/pexels-firosnv-8171308.jpg );
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  margin-bottom: 0;
+  padding: 30px;
+
+}
+#contact h2{
+  position: relative;
+  padding: 20px;
+  margin: 20px;
+}
+
+#contact h2::after{
+  content: '';
+  width: 20%;
+  height: 3px;
+  background-color: #0078FF;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+input {
+  outline: none ;
+  border: 1px solid rgb(174, 172, 172) ;
+  margin-left: 15px;
+}
+input:focus {
+  outline: none ;
+  border: 1px solid #4B9CF0;
+  box-shadow: 0 0 5px #007bff; 
+}
+#contact .cont-icon{
+  color: #0078FF;
+}
+#contact .cont-icons {
+  
+  border: #0078FF 3px solid;
+  border-radius: 50%;
+  padding: 5px;
+  transition: all 1s;
+  box-sizing: border-box;
+  overflow: hidden;  
+}
+#contact .cont-icons:hover {
+  background-color: #0078FF;
+  color: white;
+  border-color: #CDE1F8; 
+}
+footer .container{
+  
+  padding-top: 20px;
+  background-color: #0077ffca;
+ 
+}
+
+footer {
+  height: 120px;
+  padding: 10px ;
+  margin-top: 0;
+
+}
+#btn {
+  width: 30px;
+  height: 30px;
+  background-color: #0078FF;
+  color: white;
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+}
